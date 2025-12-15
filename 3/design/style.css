@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+/* FONTS 
+font-family: "Montserrat", serif;   500, 700
+font-family: "Fraunces", serif;     500
+
+*/
+body{
+    margin: 0;
+    background-color: aliceblue;
+    background-color: rgb(254, 252, 232);
+}
+
+main{
+    background-color: rgb(255, 251, 223);
+}
+
+#product-preview-modal{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    width: 45%;
+    height: 70%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.1);
+}
+
+.product-photo-container{
+    background-color: red;
+    overflow: hidden;
+    width: 50%;
+}
+
+.product-photo-container img{
+    width: 100%;
+    height: 100%;
+}
+
+.product-information-container{
+    width: 50%;
+    background-color: white;
+}
+
+.info-wrapper{
+    margin: 10%;
+}
+
+.info-wrapper .small-normal-category{
+    color: hsl(228, 12%, 48%);
+    font-weight: 500;
+    font-size: 1rem;
+    font-family: "Montserrat", serif;
+    letter-spacing: 0.7rem;
+}
+
+.info-wrapper .product-name{
+    font-family: "Fraunces", serif;  
+    font-size: 3rem;
+    font-weight: 500;
+    margin: 30px 0px;
+    line-height: 3rem;
+    width: 80%;
+}
+
+.info-wrapper .description{
+    font-family: "Montserrat", serif;
+    color: hsl(228, 12%, 48%);
+    font-weight: 500;
+    font-size: 1.2rem;
+    line-height: 2rem;
+}
+
+.price-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+}
+
+.info-wrapper .price{
+    font-family: "Fraunces";
+    font-size: 3rem;
+    font-weight: 500;
+    color: hsl(158, 36%, 37%);
+    margin: 0;
+}
+
+.info-wrapper .original-price{
+    font-family: "Montserrat", serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through;
+}   
+
+.info-wrapper .button{
+    font-family: "Montserrat", serif;
+    color: white;
+    width: 100%;
+    font-weight: 500;
+    background-color: hsl(158, 36%, 37%);
+    border: 0px;
+    padding: 20px 0px 20px 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+    position: relative;
+    transition: .4s;
+}
+
+.info-wrapper .button:hover{
+    background-color: hsla(158, 36%, 37%, 0.519);
+    cursor: pointer;
+}
+
+.button img{
+    width: 1.5rem;
+    position: absolute;
+    left: 110px;
+    top: 15px;
+}
+
+.attribution{
+    position: fixed;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50px);
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+}

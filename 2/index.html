@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./design/style.css" />
+  <script src="./design/main.js" defer ></script>
+  <title>Frontend Mentor | Mortgage repayment calculator</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+<body>
+
+  <main>
+    <div id="calculator-container">
+      <div id="calculator-left">
+        <!-- Title  -->
+        <div class="title-container">
+          <span class="title">Mortgage Calculator</span>
+          <span class="clear">Clear All</span>
+        </div>
+
+        <!-- Form  -->
+        <form action="">
+          <label>Mortgage Amount</label>
+          <div class="wrapper">
+            <input type="text" name="" id=""> 
+            <span class="dollar">$</span>
+          </div>
+          
+          <div class="dual-input">
+            <div class="left">
+              <label>Mortgage Terms</label>
+              <input type="number" name="" id="">
+              <span class="side-info years">years</span>
+            </div>
+            <div class="right">
+              <label>Mortgage Rates</label>
+              <input type="number" name="" id="">
+              <span class="side-info percent">%</span>
+            </div>
+          </div>
+          <label>Mortage Type</label>
+          <label class="custom-radio">
+            <input type="radio" name="options" checked>
+            Repayment
+          </label>
+          <label class="custom-radio">
+            <input type="radio" name="options">
+            Interest Only
+          </label>
+          <button>
+            <img src="./assets/images/icon-calculator.svg" alt="calculater">
+            Calculate Repayment
+          </button>
+        </form>
+      </div>
+      <div id="calculator-right">
+        <img src="./assets/images/illustration-empty.svg" />
+        <span class="high">Results shown here</span>
+        <span class="low">Complete the form and click “calculate repayments” to see what 
+          your monthly repayments would be.</span>
+      </div>
+    </div>
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+      Coded by <a href="#">@dev.iceice</a>.
+    </div>
+  </main>
+
+</body>
+</html>

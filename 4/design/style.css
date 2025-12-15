@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    margin: 0;
+    font-family: "Public Sans", serif;
+    background-color: white;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    padding: 10px 0px;
+    position: relative;
+    z-index: 3;
+}
+
+.nav-links-container{
+    color: hsl(233, 8%, 62%);
+}
+
+.nav-links-container ul li{
+    list-style-type: none;
+    display: inline-block;
+    margin: 0px 10px;
+}
+
+.nav-btn{
+    background: linear-gradient(to right,rgb(47, 205, 65), rgb(76, 209, 227));
+    color: white;
+    border-radius: 30px;
+    padding: 12px 40px;
+}
+
+/* hero */
+section{
+    width: 100%;
+    height: auto;
+}
+
+#hero{
+    display: flex;
+    height: 100dvh;
+    background-color: hsl(0, 0%, 98%);
+    overflow: hidden;
+}
+
+#hero .left{
+    width: 50%;
+    margin: 5%;
+}
+
+#hero .left h1{
+    font-size: 4rem;
+    font-weight: 300;
+    margin: 10rem 0 0 0;
+}
+
+#hero .left p{
+    color: hsl(233, 8%, 62%);
+    margin: 2rem 0px 4rem 0px;
+    width: 70%;
+    font-size: 1.2rem;
+}
+
+#hero .right{
+    width: 50%;
+    position: relative;
+    height: 100%;
+}
+
+#hero .right .bg-1{
+    position: absolute;
+    right: -60%;
+    top: -20%;
+    z-index: 1;
+}
+
+#hero .right .bg-2{
+    position: absolute;
+    right: -15%;
+    top: -15%;
+    z-index: 2;
+    object-fit: cover; 
+}
+
+#section-2{
+    width: 90%;
+    height: auto;
+    background-color: hsl(220, 16%, 96%);
+    padding: 5% 5% 2% 5%;
+    position: relative;
+    top: -100px;
+    overflow-x: hidden;
+    margin-bottom: 3000px;
+}
+
+#section-2 h1{
+    font-size: 3rem;
+    margin: 0;
+    font-weight: 300;
+}
+
+#section-2 p{
+    color: hsl(233, 8%, 62%);
+    margin: 2rem 0px 4rem 0px;
+    width: 70%;
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+#section-2 .grid-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: auto;
+}
+
+#section-2 .grid-container h1{
+    font-size: 2rem;
+    margin: 40px 0 0 0;
+}
+
+#section-2 .grid-container p{
+    width: 90%;
+}
+
+
+.grid-container .item-1{
+    width: 100%;
+}
+
+.grid-container .item-2{
+    
+}
+
+.grid-container .item-3{
+    
+}
+
+.grid-container .item-4{
+    
+}
+

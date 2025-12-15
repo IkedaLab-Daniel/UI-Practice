@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css" />
+        <link rel="icon" href="./assets/images/logo.png" />
+        <script src="main.js" defer></script>
+        <title>Rustee's World</title>
+    </head>
+
+    <body>
+        <video autoplay muted loop id="myVideo">
+            <source src="./assets/video/bg videoo.mp4" type="video/mp4">
+        </video>
+
+        <header>
+            <img src="./assets/images/titlelogo.ico" alt="logo" />
+        </header>
+
+        <main>
+            <section class="main-left">
+                <div class="link-container">
+                    <img 
+                        src="./assets/images/menubutton/buttonHome.png" 
+                        alt="home"
+                        onclick="openPage(event, 'home')">
+                    <img 
+                        src="./assets/images/menubutton/buttonProfile.png" 
+                        alt="profile"
+                        onclick="openPage(event, 'profile')">
+                    <img 
+                        src="./assets/images/menubutton/buttonGuest.png" 
+                        alt="guest"
+                        onclick="openPage(event, 'guest')">
+                    <img 
+                        src="./assets/images/menubutton/buttonSocials.png" 
+                        alt="socials"
+                        onclick="openPage(event, 'socials')">
+                    <img src="./assets/music/noteplay.png" 
+                        class="note-stop" 
+                        alt="note-play"
+                    >
+                    <img src="./assets/music/notestop.gif"
+                        class="note-play"
+                        alt="note-stop"
+                    >
+                </div>
+            </section>
+            <section class="main-right">
+                <div class="tab-content-container">
+                    
+                    <div id="home" class="tab-content">
+                        <div class="home-container">
+                            <img class="hometext" src="./assets/images/home/HomeText.png" alt="home-text">
+                            <div class="avatar-container">
+                                <div class="avatar-photo">
+                                    <img class="avatar" src="./assets/images/home/avatar.png" alt="avatar">
+                                </div>
+                                <div class="info">
+                                    <p class="rustee">Rustee:</p>
+                                    <p class="description">Hello there! Welcome to my world</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="profile" class="tab-content">
+                        <div class="profile-container">
+                            <div class="book">
+                                <div class="book-left">
+                                    <h1>Profile:</h1>
+                                    <div class="grid-container">
+                                        <div class="item-1 grid-item">
+                                            <p>Name:</p>
+                                            <p>RUSTEE JAY TOLENTINO</p>
+                                        </div>
+                                        <div class="item-2 grid-item">
+                                            <p>Date of Birth:</p>
+                                            <p>11-15-200X</p>
+                                        </div>
+                                        <div class="item-3 grid-item">
+                                            <p>FavS:</p>
+                                            <p>Food: Vanilla</p>
+                                            <p>Color: White</p>
+                                        </div>
+                                        <div class="item-4 grid-item">
+                                            <p>My 1st:</p>
+                                            <p>Gadget: Gameboy</p>
+                                            <p>Pet: Cat</p>
+                                        </div>
+                                        <div class="item-5 grid-item">
+                                            <p>Dream:</p>
+                                            <p>To excel in my chosen path, to be successful and live a lavish lifestyle which I didn't experienced yet.</p>
+                                        </div>
+                                        <div class="item-6 grid-item">
+                                            <p>My last show viewed:</p>
+                                            <p>Shameless</p>
+                                        </div>
+                                        <div class="item-7 grid-item">
+                                            <p>I'm good at:</p>
+                                            <p>Arts and exploring</p>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                                <div class="book-right">
+                                    <h1>About Me: </h1>
+                                    <p>Currently taking ist year of a
+                                        Bachelor of Soienoe in Information
+                                        Teohnology, Iue aluaus been fasoinated bu
+                                        how teohnology works. This ouriosity has driven me to Study the inner workings of computers.</p><br/>
+                                    <p>Im excited to gain the knowledge and kills to not only understand this complex world, but to also be a part of building and shaping the future of technology.</p>
+                                    <img src="./assets/images/profile/treeprofile.png" alt="tree">
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                    <div id="guest" class="tab-content">
+                        <div class="guest-container">
+                            <div class="slambook">
+                                <div class="fieldset-container">
+                                    <fieldset>
+                                        <legend>About Me</legend>
+                                        <label for="name">Name:</label>
+                                        <input type="text" name="name"><br/>
+                                        <label for="Nickname">Nickname:</label>
+                                        <input type="text" name="nickname"><br/>
+                                        <label for="birthday">Birthday: </label>
+                                        <input type="date" name="birthday"><br/>
+                                        <label>Male</label>
+                                        <input type="radio" name="gender">
+                                        <label>Female</label>
+                                        <input type="radio" name="gender">
+                                        <label for="education">Educational Attainment:</label>
+                                        <select name="education" id="">
+                                            <option>Choose Level</option>
+                                            <optgroup label="Elementary School">
+                                                <option value="grade-1">Grade 1</option>
+                                                <option value="grade-2">Grade 2</option>
+                                                <option value="grade-3">Grade 3</option>
+                                                <option value="grade-4">Grade 4</option>
+                                                <option value="grade-5">Grade 5</option>
+                                                <option value="grade-6">Grade 6</option>
+                                            </optgroup>
+                                            <optgroup label="Junior High School">
+                                                <option value="grade-7">Grade 7</option>
+                                                <option value="grade-8">Grade 8</option>
+                                                <option value="grade-9">Grade 9</option>
+                                                <option value="grade-10">Grade 10</option>
+                                            </optgroup>
+                                            <optgroup label="Senior School">
+                                                <option value="grade-11">Grade 11</option>
+                                                <option value="grade-12">Grade 12</option>
+                                            </optgroup>
+                                            <optgroup label="College Undergraduate">
+                                                <option value="year-1">1st Year</option>
+                                                <option value="year-2">2nd Year</option>
+                                                <option value="year-3">3rd Year</option>
+                                                <option value="year-4">4th Year</option>
+                                            </optgroup>
+                                            <optgroup label="Graduage Studies">
+                                                <option value="BS">Bachelor's Degree</option>
+                                                <option value="MS">Master's Degree</option>
+                                                <option value="Phd">Doctorate Degree</option>
+                                            </optgroup>
+                                        </select>
+                                    </fieldset>
+                                    
+                                    <fieldset>
+                                        <legend>Favorite Bini Member(s)</legend>
+                                        <div class="bini-container">
+                                            <div class="bini-left">
+                                                <input type="checkbox">
+                                                <label>Aish</label><br/>
+                                                <input type="checkbox">
+                                                <label>Colet</label><br/>
+                                                <input type="checkbox">
+                                                <label>Jhoanna</label><br/>
+                                                <input type="checkbox">
+                                                <label>Stacey</label><br/>
+                                            </div>
+                                            <div class="bini-right">
+                                                <input type="checkbox">
+                                                <label>Maloi</label><br/>
+                                                <input type="checkbox">
+                                                <label>Mikha</label><br/>
+                                                <input type="checkbox">
+                                                <label>Gwen</label><br/>
+                                                <input type="checkbox">
+                                                <label>Sheena</label><br/>
+                                            </div>
+                                        </div>
+                                    </fieldset>
+    
+                                    <fieldset>
+                                        <legend>Favorites</legend>
+                                        <label for="color">Color:</label>
+                                        <input type="color"><br/>
+                                        <label for="food">Food:</label>
+                                        <input type="text" name="food"><br/>
+                                        <label for="food">Movie:</label>
+                                        <input type="text" name="movie"><br/>
+                                        <label for="food">Song:</label>
+                                        <input type="text" name="song"><br/>
+                                    </fieldset>
+    
+                                    <fieldset>
+                                        <legend>Message to your self 10 years from now:</legend>
+                                        <textarea 
+                                        name="message" 
+                                        placeholder="enter your message here"
+                                        rows="5"
+                                        ></textarea>
+                                    </fieldset>
+                                </div>
+                                
+                                <button type="submit" id="send">Submit</button>
+                                <div id="send-modal">
+                                    <button id="close">Close</button>
+                                    <p>Your slambook has benn submitted!</p>
+                                    <p>THANK YOU!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="socials" class="tab-content">
+                        <div class="social-container">
+                            <div class="card">
+                                <img src="./assets/images/socials/fb.png" alt="fb">
+                                <p>Let's be friends and connect with me on Facebook.</p>
+                            </div>
+                            <div class="card">
+                                <img src="./assets/images/socials/linkedin.png" alt="linkedin">
+                                <p>I'm open to newopportunities! See my Indeed profile.</p>
+                            </div>
+                            <div class="card">
+                                <img src="./assets/images/socials/mail.png" alt="mail">
+                                <p>Collaborate? Email your proposal!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,207 @@
+@font-face {
+    font-family: 'PlusJakartaSans';
+    src: url('../assets/fonts/PlusJakartaSans-VariableFont_wght.ttf');
+}
+
+body{
+    margin: 0;
+    background-color: hsl(202, 86%, 94%);
+    font-family: 'PlusJakartaSans';
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+}
+
+#calculator-container{
+    background-color: white;
+    width: 80vw;
+    max-width: 900px;
+    height: auto;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+#calculator-left{
+    color: hsl(202, 55%, 16%);
+    background-color: white;
+    width: 50%;
+    height: 100%;
+    padding: 30px;
+}
+
+.title-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.clear{
+    font-size: 0.8rem;
+    text-decoration: underline;
+    color: hsl(200, 24%, 40%);
+}
+
+
+#calculator-left form{
+    margin: 20px 0px;
+}
+
+form label{
+    display: block;
+    margin: 5px;
+    font-size: 0.8rem;
+}
+
+form input[type="text"]{
+    font-size: 1.1rem;
+    width: 85%;
+    padding: 10px 10px 10px 50px;
+    margin-bottom: 10px;
+    transition: .4s;
+    outline: none;
+    position: relative;
+}
+
+form input[type="text"]:focus{
+    border: 2px solid #b1c975;
+}
+
+form input[type="number"]{
+    font-size: 1.1rem;
+    width: 80%;
+    padding: 10px 10px;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+form input[type=number]:focus{
+    border: 2px solid #90a4b6;
+}
+
+.wrapper{
+    position: relative;
+}
+
+.dollar{
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    background-color: #b1c975;
+    padding: 11px 15px;
+    font-weight: 600;
+}
+
+.dual-input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 105%;
+}
+
+.dual-input .left{
+    width: 50%;
+    position: relative;
+}
+
+.dual-input .right{
+    width: 50%;
+    position: relative;
+}
+
+.side-info{
+    background-color:#cbe6fe;
+    padding: 11px 6px;
+    position: absolute;
+    right: 19px;
+    bottom: 11px;
+    width: 30%;
+    text-align: center;
+}
+
+.custom-radio{
+    border: .5px solid black;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 15px 5px;
+    border-radius: 5px;
+    margin-bottom: 10px
+}
+
+form button{
+    background-color: rgb(190, 235, 101);
+    padding: 15px 30px 15px 50px;
+    font-family: 'PlusJakartaSans';
+    border: 0px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-top: 30px;
+    position: relative;
+    transition: .4s;
+}
+
+form button:hover{
+    cursor: pointer;
+    background-color: rgba(190, 235, 101, 0.728);
+}
+
+form button img{
+    width: 1.2rem;
+    position: absolute;
+    left: 25px;
+}
+
+#calculator-right{
+    background-color: hsl(202, 55%, 16%);
+    width: 50%;
+    height: auto;
+    border-bottom-left-radius: 20%;
+    padding: 0px 20px 0px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#calculator-right img{
+    width: 40%;
+}
+
+#calculator-right .high{
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: white;
+    margin-bottom: 15px;
+}
+
+#calculator-right .low{
+    font-size: 0.8rem;
+    color: #c2c2c2;
+    text-align: center;
+}
+
+
+.attribution{
+    font-size: 11px;
+    position: fixed;
+    bottom: 0%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.attribution a {
+     color: hsl(228, 45%, 44%);
+}
+
